@@ -78,7 +78,7 @@ TXT 与 DOCX 都是**纯 Swift 手写实现**（DOCX 直接生成 OOXML ZIP，�
 | 项     | 说明                                                                       |
 | ----- | ------------------------------------------------------------------------ |
 | 模型    | `Hy-MT2-1.8B-1.25Bit.gguf`，18 亿参数，1.25 bit 量化                            |
-| 权重格式  | **Sherry STQ1_0，1.3125 bpw**，权重常驻统一内存做 GEMV（**不是 LUT4，也不是 affine INT4**） |
+| 权重格式  | **Sherry STQ1_0，1.3125 bpw**，权重常驻统一内存做 GEMV                       |
 | 文件实证  | GGUF v3 / 461,860,800 B / 354 张量 / type 42                               |
 | 推理    | Metal 常驻 `MTLBuffer`，每 token 225 次 GEMV，权重全程不展开成 fp16                    |
 | 语言/框架 | Swift 6 + SwiftUI + AppKit，严格并发（actor 调度、`Task.detached`）                |
